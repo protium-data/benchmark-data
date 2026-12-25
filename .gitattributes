@@ -1,0 +1,3 @@
+# Every byte as it was published.
+/donext-v2/** -text
+*.zst binary
