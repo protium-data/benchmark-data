@@ -1,4 +1,4 @@
-# protium-data
+# benchmark-data
 
 Public tables of 4G/5G measurements for the benchmarks of
 [Protium](https://github.com/vectorsss/protium), a columnar file format. They are here, and not in
