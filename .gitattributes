@@ -1,3 +1,4 @@
 # Every byte as it was published.
 /donext-v2/** -text
+/drive-tests/** -text
 *.zst binary
